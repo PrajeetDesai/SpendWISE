@@ -1,0 +1,5 @@
+{
+  "name": "SpendWISE",
+  "description": "A sophisticated expense tracker that uses Gemini AI to provide personalized spending insights, alongside visual analytics and easy data export.",
+  "requestFramePermissions": []
+}
